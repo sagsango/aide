@@ -64,6 +64,8 @@
 
     See './configure --help' for the available configuration options.
 
+XXX: Nothing is perfect; for security!
+
     Dynamic versus Static Linking
     -----------------------------
 
